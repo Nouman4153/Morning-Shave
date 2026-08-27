@@ -111,64 +111,14 @@
       font-size: 1.6rem;
     }
 
-    /* ===== SUMMER BANNER ===== */
-    .summer-banner {
-      background: linear-gradient(135deg, #fce4c8 0%, #f8d4b0 40%, #f5c8a0 100%);
+    /* ===== BANNER IMAGE ===== */
+    .banner-image {
+      width: 100%;
       border-radius: 20px;
-      padding: 2rem 2.5rem;
       margin-bottom: 2.2rem;
-      text-align: center;
-      border: 1px solid #ecc09c;
-      box-shadow: 0 4px 16px rgba(200, 130, 60, 0.15);
-      position: relative;
-      overflow: hidden;
-    }
-    .summer-banner::after {
-      content: "☀️";
-      position: absolute;
-      font-size: 7rem;
-      opacity: 0.08;
-      right: -0.5rem;
-      bottom: -2rem;
-      transform: rotate(-10deg);
-    }
-    .summer-banner .badge-top {
-      display: inline-block;
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: #8a4f2a;
-      background: rgba(255, 255, 255, 0.5);
-      padding: 0.2rem 1.2rem;
-      border-radius: 40px;
-      backdrop-filter: blur(4px);
-      margin-bottom: 0.4rem;
-    }
-    .summer-banner .main-text {
-      font-size: 3.2rem;
-      font-weight: 900;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
-      color: #3d2010;
-      text-shadow: 0 2px 8px rgba(255, 200, 120, 0.2);
-    }
-    .summer-banner .main-text .highlight {
-      background: linear-gradient(180deg, transparent 50%, rgba(255, 200, 100, 0.3) 50%);
-      padding: 0 0.2rem;
-    }
-    .summer-banner .sub-text {
-      font-size: 1rem;
-      font-weight: 500;
-      color: #6b3f25;
-      margin-top: 0.2rem;
-      opacity: 0.85;
-    }
-    .summer-banner .sub-text span {
-      background: rgba(255, 255, 255, 0.25);
-      padding: 0.1rem 0.8rem;
-      border-radius: 40px;
-      backdrop-filter: blur(2px);
+      display: block;
+      border: 1px solid #e8e0d8;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
     }
 
     @media (max-width: 480px) {
@@ -176,21 +126,15 @@
       .post-container { padding: 1.6rem 1rem; }
       h1 { font-size: 1.6rem; }
       h2 { font-size: 1.3rem; }
-      .summer-banner { padding: 1.4rem 1rem; }
-      .summer-banner .main-text { font-size: 2.2rem; }
-      .summer-banner .sub-text { font-size: 0.85rem; }
+      .banner-image { border-radius: 14px; }
     }
   </style>
 </head>
 <body>
 <div class="post-container">
 
-  <!-- ===== SUMMER BANNER ===== -->
-  <div class="summer-banner">
-    <div class="badge-top">☀️ seasonal refresh</div>
-    <div class="main-text">SUMMER<br><span class="highlight">IS EASIER</span></div>
-    <div class="sub-text"><span>with a faster morning routine</span></div>
-  </div>
+  <!-- ===== BANNER IMAGE ===== -->
+  <img src="Screenshot 2026-08-28 at 1.50.55 AM.png" alt="Summer is easier" class="banner-image">
 
   <h1>Why Your Morning Shave Takes So Long—and What Makes a Shaver Faster</h1>
   <div class="subhead">Most morning shaves start well. The cheeks are done quickly, the mustache area doesn't take much longer, and it feels like you're nearly finished. Then comes the chin. You find a patch under the jaw. Another one appears on the neck. Five minutes later, you're still trying to catch three hairs that somehow survived everything.</div>
