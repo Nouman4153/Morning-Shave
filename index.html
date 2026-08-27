@@ -7,7 +7,7 @@
   <!-- Font & base styling -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -128,16 +128,83 @@
       margin-top: 2.4rem;
       border-left: 6px solid #1d4ed8;
     }
+
+    /* ===== SUMMER BANNER ===== */
+    .summer-banner {
+      background: linear-gradient(145deg, #fce9d6 0%, #fbd5b3 100%);
+      border-radius: 20px;
+      padding: 1.8rem 2.2rem;
+      margin-bottom: 2.2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 1px solid #f5cba0;
+      box-shadow: 0 4px 12px rgba(235, 150, 70, 0.12);
+      position: relative;
+      overflow: hidden;
+    }
+    .summer-banner::before {
+      content: "☀️";
+      position: absolute;
+      font-size: 5rem;
+      opacity: 0.10;
+      right: -0.5rem;
+      top: -1rem;
+      transform: rotate(15deg);
+    }
+    .summer-banner .tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #b45a2e;
+      background: rgba(255, 255, 255, 0.55);
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      display: inline-block;
+      margin-bottom: 0.3rem;
+      backdrop-filter: blur(2px);
+    }
+    .summer-banner .main-line {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: #462615;
+      margin: 0.1rem 0 0.2rem 0;
+    }
+    .summer-banner .sub-line {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #6b3f25;
+      opacity: 0.85;
+    }
+    .summer-banner .sub-line span {
+      background: rgba(255, 255, 255, 0.3);
+      padding: 0.1rem 0.6rem;
+      border-radius: 40px;
+    }
     @media (max-width: 480px) {
       body { padding: 1rem 0.8rem; }
       .post-container { padding: 1.8rem 1.2rem; }
       h1 { font-size: 1.8rem; }
       h2 { font-size: 1.4rem; }
+      .summer-banner { padding: 1.4rem 1.2rem; }
+      .summer-banner .main-line { font-size: 2.1rem; }
     }
   </style>
 </head>
 <body>
 <div class="post-container">
+
+  <!-- ===== SUMMER BANNER ===== -->
+  <div class="summer-banner">
+    <div class="tag">☀️ seasonal</div>
+    <div class="main-line">SUMMER<br>IS EASIER</div>
+    <div class="sub-line"><span>with a faster morning shave</span></div>
+  </div>
 
   <h1>Why Your Morning Shave Takes So Long—and What Makes a Shaver Faster</h1>
   <div class="subhead">Most morning shaves start well. The cheeks are done quickly, the mustache area doesn't take much longer, and it feels like you're nearly finished. Then comes the chin. You find a patch under the jaw. Another one appears on the neck. Five minutes later, you're still trying to catch three hairs that somehow survived everything.</div>
